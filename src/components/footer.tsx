@@ -27,7 +27,7 @@ export default function Footer() {
             </Link>
           </Button>
           <Button variant="ghost" size="icon" asChild>
-            <Link href="#" target="_blank">
+            <Link href="https://share.google/OkkxV06DqatJpQYJy" target="_blank">
               <MapPin className="h-5 w-5 text-muted-foreground" />
               <span className="sr-only">Localização</span>
             </Link>

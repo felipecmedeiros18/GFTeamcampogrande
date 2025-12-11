@@ -39,9 +39,11 @@ export default function CtaSection() {
               </span>
             </Link>
           </Button>
-          <Button size="lg" variant="secondary">
-            <MapPin className="mr-2 h-5 w-5" />
-            Localização
+          <Button size="lg" variant="secondary" asChild>
+            <Link href="https://share.google/OkkxV06DqatJpQYJy" target="_blank">
+              <MapPin className="mr-2 h-5 w-5" />
+              Localização
+            </Link>
           </Button>
         </div>
       </div>
