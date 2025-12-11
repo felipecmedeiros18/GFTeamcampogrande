@@ -19,22 +19,16 @@
       "imageHint": "martial arts instructor"
     },
     {
-      "id": "schedule-kids",
-      "description": "Image for the kids class schedule.",
-      "imageUrl": "https://i.imgur.com/8cawbLl.jpeg",
-      "imageHint": "kids training"
+      "id": "schedule-full-1",
+      "description": "Schedule for jiu-jitsu classes part 1.",
+      "imageUrl": "https://i.imgur.com/znZee3v.png",
+      "imageHint": "class schedule"
     },
     {
-      "id": "schedule-teens",
-      "description": "Image for the teens class schedule.",
-      "imageUrl": "https://i.imgur.com/O1CBQsA.png",
-      "imageHint": "teens sport"
-    },
-    {
-      "id": "schedule-adults",
-      "description": "Image for the adults class schedule.",
-      "imageUrl": "https://i.imgur.com/yGVPl2t.png",
-      "imageHint": "adult training"
+      "id": "schedule-full-2",
+      "description": "Schedule for jiu-jitsu classes part 2.",
+      "imageUrl": "https://i.imgur.com/tGPODvh.png",
+      "imageHint": "class schedule"
     },
     {
       "id": "gallery-1",
