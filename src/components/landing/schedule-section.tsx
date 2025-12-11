@@ -10,7 +10,7 @@ const scheduleData = [
   },
   {
     title: "Teen Heroes",
-    times: ["Seg, Qua, Sex - 19:00", "Ter, Qui - 10:00"],
+    times: ["Ter e Qui - 19h", "Seg e Qua - 10h"],
     image: placeholderImages.placeholderImages.find(p => p.id === 'schedule-teens'),
   },
   {
