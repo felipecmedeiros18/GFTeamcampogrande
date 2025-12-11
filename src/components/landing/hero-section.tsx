@@ -35,7 +35,7 @@ export default function HeroSection() {
             <a href="#cta">Quero Fazer Uma Aula Experimental</a>
           </Button>
           <Button size="lg" variant="secondary" asChild>
-            <a href="#">Falar no WhatsApp</a>
+            <a href="https://wa.me/5521977316648" target="_blank">Falar no WhatsApp</a>
           </Button>
         </div>
       </div>

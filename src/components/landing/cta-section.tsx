@@ -27,9 +27,11 @@ export default function CtaSection() {
           Agende agora sua aula experimental gratuita e venha fazer parte da nossa família.
         </p>
         <div className="mt-8 flex flex-wrap gap-4 justify-center">
-          <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white">
-            <MessageCircle className="mr-2 h-5 w-5" />
-            WhatsApp
+          <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white" asChild>
+            <Link href="https://wa.me/5521977316648" target="_blank">
+              <MessageCircle className="mr-2 h-5 w-5" />
+              WhatsApp
+            </Link>
           </Button>
           <Button size="lg" className="bg-pink-600 hover:bg-pink-700 text-white" asChild>
             <Link href="https://www.instagram.com/gfteamcg.rj?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">

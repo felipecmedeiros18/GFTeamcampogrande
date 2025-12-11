@@ -15,7 +15,7 @@ export default function Footer() {
         </div>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon" asChild>
-            <Link href="#" target="_blank">
+            <Link href="https://wa.me/5521977316648" target="_blank">
               <MessageCircle className="h-5 w-5 text-muted-foreground" />
               <span className="sr-only">WhatsApp</span>
             </Link>
