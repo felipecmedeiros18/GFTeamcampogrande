@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A slow-motion, black and white shot of a jiu-jitsu training session.",
+      "imageUrl": "https://images.unsplash.com/photo-1550002079-9d3b345f3dfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aml1aml0c3UlMjB0cmFpbmluZ3xlbnwwfHx8fDE3NjUzODg4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jiujitsu training"
+    },
+    {
+      "id": "about-professor-students",
+      "description": "The professor with a group of students after a class.",
+      "imageUrl": "https://images.unsplash.com/photo-1739223404257-a52bc21529c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWFjaGVyJTIwc3R1ZGVudHN8ZW58MHx8fHwxNzY1NDY5Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher students"
+    },
+    {
+      "id": "instructor-profile",
+      "description": "A professional portrait of the head instructor.",
+      "imageUrl": "https://images.unsplash.com/photo-1613611864136-0ace2a3b9926?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYXJ0aWFsJTIwYXJ0cyUyMGluc3RydWN0b3J8ZW58MHx8fHwxNzY1Mzg4ODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "martial arts instructor"
+    },
+    {
+      "id": "schedule-kids",
+      "description": "Image for the kids class schedule.",
+      "imageUrl": "https://images.unsplash.com/photo-1655842556575-e8c871982258?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxraWRzJTIwdHJhaW5pbmd8ZW58MHx8fHwxNzY1NDY5Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids training"
+    },
+    {
+      "id": "schedule-teens",
+      "description": "Image for the teens class schedule.",
+      "imageUrl": "https://images.unsplash.com/photo-1610971465010-18145a9fbc8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWVucyUyMHNwb3J0fGVufDB8fHx8MTc2NTQ2OTY5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teens sport"
+    },
+    {
+      "id": "schedule-adults",
+      "description": "Image for the adults class schedule.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691736722-cda1858056e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhZHVsdCUyMHRyYWluaW5nfGVufDB8fHx8MTc2NTQ2OTY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adult training"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A dynamic shot from a jiu-jitsu match.",
+      "imageUrl": "https://images.unsplash.com/photo-1578540592914-8ab78306444f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqaXVqaXRzdSUyMG1hdGNofGVufDB8fHx8MTc2NTQ2OTY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jiujitsu match"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Happy kids during a martial arts class.",
+      "imageUrl": "https://images.unsplash.com/photo-1607031767898-5f319512ff1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxraWRzJTIwbWFydGlhbCUyMGFydHN8ZW58MHx8fHwxNzY1Mzg4ODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids martial arts"
+    },
+    {
+      "id": "gallery-3",
+      "description": "The entire team posing for a group photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWFtJTIwcGhvdG98ZW58MHx8fHwxNzY1NDQ3MTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team photo"
+    },
+    {
+      "id": "gallery-4",
+      "description": "An intense training session moment.",
+      "imageUrl": "https://images.unsplash.com/photo-1739430548335-6b3e76ddbd10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cmFpbmluZyUyMHNlc3Npb258ZW58MHx8fHwxNzY1Mzg5NzgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "training session"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A student receiving an award at a ceremony.",
+      "imageUrl": "https://images.unsplash.com/photo-1701723598866-d2f29a49a24c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhd2FyZCUyMGNlcmVtb255fGVufDB8fHx8MTc2NTQwMjY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "award ceremony"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Smiling children in their jiu-jitsu uniforms.",
+      "imageUrl": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXBweSUyMGNoaWxkcmVufGVufDB8fHx8MTc2NTQwNjk5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy children"
+    },
+    {
+      "id": "gallery-7",
+      "description": "A focused competitor during a match.",
+      "imageUrl": "https://images.unsplash.com/photo-1550937966-fe9f1819a9e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aml1aml0c3UlMjBjb21wZXRpdGlvbnxlbnwwfHx8fDE3NjU0Njk2OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jiujitsu competition"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A close-up of a jiu-jitsu grip.",
+      "imageUrl": "https://images.unsplash.com/photo-1592883605026-fd661f7c5931?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aml1aml0c3UlMjBkZXRhaWx8ZW58MHx8fHwxNzY1NDY5Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jiujitsu detail"
+    },
+    {
+      "id": "cta-background",
+      "description": "A powerful image of the GF Team.",
+      "imageUrl": "https://images.unsplash.com/photo-1565593613892-8abf851c0458?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqaXVqaXRzdSUyMHRlYW18ZW58MHx8fHwxNzY1NDY5Njk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jiujitsu team"
+    }
+  ]
 }
