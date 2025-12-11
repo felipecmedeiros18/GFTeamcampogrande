@@ -23,10 +23,10 @@ export default function HeroSection() {
         <h1 className="text-4xl md:text-6xl font-headline font-bold tracking-tight">
           GF Team Campo Grande RJ
         </h1>
-        <p className="mt-4 max-w-3xl mx-auto text-lg md:text-xl text-foreground/90">
+        <p className="mt-4 max-w-3xl mx-auto text-lg md:text-xl text-white/90">
           Jiu-jitsu Educativo, Inclusivo e de Alto Rendimento
         </p>
-        <p className="mt-4 flex items-center justify-center gap-2 font-semibold text-foreground/80">
+        <p className="mt-4 flex items-center justify-center gap-2 font-semibold text-white/80">
           <MapPin className="h-5 w-5" />
           Estrada do Cabuçu, 2047 – Campo Grande – RJ
         </p>

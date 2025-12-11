@@ -22,7 +22,7 @@ export default function CtaSection() {
         <h2 className="text-4xl md:text-5xl font-bold font-headline">
           Pronto para evoluir no jiu-jitsu?
         </h2>
-        <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-foreground/80">
+        <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-white/80">
           Agende agora sua aula experimental gratuita e venha fazer parte da nossa família.
         </p>
         <div className="mt-8 flex flex-wrap gap-4 justify-center">
