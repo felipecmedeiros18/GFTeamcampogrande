@@ -12,7 +12,7 @@ export default function InstructorSection() {
           <div className="order-2 md:order-1 space-y-6">
             <h2 className="text-3xl font-bold font-headline">O Professor</h2>
             <p className="text-lg text-muted-foreground">
-              Professor faixa-preta formado pela GFTeam, com anos de experiência no ensino de jiu-jitsu para todas as idades.
+              Professor André Aicaua
             </p>
             <p className="text-lg text-muted-foreground">
               Atua com metodologia baseada em disciplina, técnica, respeito e evolução constante, sempre prezando por um ambiente inclusivo e motivador.
