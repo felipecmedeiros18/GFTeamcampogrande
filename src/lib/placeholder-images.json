@@ -31,12 +31,6 @@
       "imageHint": "teens sport"
     },
     {
-      "id": "schedule-adults-beginner",
-      "description": "Image for the beginner adults class schedule.",
-      "imageUrl": "https://i.imgur.com/znZee3v.png",
-      "imageHint": "beginner training"
-    },
-    {
       "id": "schedule-adults",
       "description": "Image for the adults class schedule.",
       "imageUrl": "https://i.imgur.com/yGVPl2t.png",
