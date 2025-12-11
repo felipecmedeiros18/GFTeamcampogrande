@@ -1,25 +1,6 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-
-const GiIcon = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg
-    {...props}
-    xmlns="http://www.w3.org/2000/svg"
-    width="24"
-    height="24"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-  >
-    <path d="m10 10-2 2 2 2" />
-    <path d="M14 14 16 12 14 10" />
-    <path d="M5.5 16.5 9 3l4 3 4-3 3.5 13.5" />
-    <path d="M8 17h8" />
-  </svg>
-);
+import Image from 'next/image';
 
 export default function Header() {
   return (
@@ -27,7 +8,13 @@ export default function Header() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <GiIcon className="h-6 w-6" />
+            <Image
+              src="https://i.imgur.com/mLZrdBU.jpeg"
+              alt="GF Team Logo"
+              width={40}
+              height={40}
+              className="rounded-full"
+            />
             <span className="font-bold">
               GF Team <span className="hidden sm:inline-block">Campo Grande RJ</span>
             </span>
