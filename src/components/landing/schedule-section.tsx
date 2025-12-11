@@ -5,7 +5,7 @@ import placeholderImages from "@/lib/placeholder-images.json";
 const scheduleData = [
   {
     title: "Baby / Heroes Kids",
-    times: ["Seg, Qua, Sex - 18:00", "Ter, Qui - 09:00"],
+    times: ["Seg e Qua - 18h e 19h", "Ter e Qui - 17h"],
     image: placeholderImages.placeholderImages.find(p => p.id === 'schedule-kids'),
   },
   {
