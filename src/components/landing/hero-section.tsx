@@ -14,7 +14,7 @@ export default function HeroSection() {
           alt={heroImage.description}
           fill
           className="object-cover"
-          style={{ objectPosition: 'center 40%' }}
+          style={{ objectPosition: 'center 50%' }}
           data-ai-hint={heroImage.imageHint}
           priority
         />
