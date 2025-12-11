@@ -8,7 +8,7 @@ export default function GallerySection() {
     <section>
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-headline text-primary">Galeria de Momentos</h2>
+          <h2 className="text-3xl font-bold font-headline">Galeria de Momentos</h2>
           <p className="text-lg text-muted-foreground mt-2">Nossa jornada em imagens</p>
         </div>
         <div className="columns-2 sm:columns-3 lg:columns-4 gap-4 space-y-4">

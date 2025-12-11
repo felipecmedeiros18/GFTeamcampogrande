@@ -33,7 +33,7 @@ export default function ProgramsSection() {
     <section>
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-headline text-primary">Nossas Turmas</h2>
+          <h2 className="text-3xl font-bold font-headline">Nossas Turmas</h2>
           <p className="text-lg text-muted-foreground mt-2">Programas para todas as idades e níveis</p>
         </div>
         <div className="max-w-3xl mx-auto">

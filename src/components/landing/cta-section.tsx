@@ -20,7 +20,7 @@ export default function CtaSection() {
       <div className="absolute inset-0 bg-black/80" />
       <div className="relative z-10 container mx-auto px-4">
         <h2 className="text-4xl md:text-5xl font-bold font-headline">
-          Pronto para <span className="text-primary">evoluir</span> no jiu-jitsu?
+          Pronto para evoluir no jiu-jitsu?
         </h2>
         <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-foreground/80">
           Agende agora sua aula experimental gratuita e venha fazer parte da nossa família.

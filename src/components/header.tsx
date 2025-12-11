@@ -27,7 +27,7 @@ export default function Header() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <GiIcon className="h-6 w-6 text-primary" />
+            <GiIcon className="h-6 w-6" />
             <span className="font-bold">
               GF Team <span className="hidden sm:inline-block">Campo Grande RJ</span>
             </span>

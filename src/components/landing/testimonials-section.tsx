@@ -32,7 +32,7 @@ export default function TestimonialsSection() {
     <section>
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-headline text-primary">O que Nossos Alunos Dizem</h2>
+          <h2 className="text-3xl font-bold font-headline">O que Nossos Alunos Dizem</h2>
           <p className="text-lg text-muted-foreground mt-2">A voz da nossa comunidade</p>
         </div>
         <Carousel
@@ -48,7 +48,7 @@ export default function TestimonialsSection() {
                 <div className="p-1">
                   <Card className="h-full bg-background flex flex-col justify-between shadow-md">
                     <CardContent className="p-6 text-center flex-grow">
-                      <Quote className="h-8 w-8 text-primary mx-auto mb-4" />
+                      <Quote className="h-8 w-8 mx-auto mb-4" />
                       <p className="italic text-muted-foreground">"{testimonial.quote}"</p>
                     </CardContent>
                     <div className="p-4 bg-muted/20 text-center">

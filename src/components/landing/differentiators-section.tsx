@@ -3,27 +3,27 @@ import { Users, BookOpen, BrainCircuit, Trophy, ShieldCheck, TrendingUp } from '
 
 const differentiators = [
   {
-    icon: <Users className="h-8 w-8 text-primary" />,
+    icon: <Users className="h-8 w-8" />,
     title: 'Equipe de Alto Nível',
   },
   {
-    icon: <BookOpen className="h-8 w-8 text-primary" />,
+    icon: <BookOpen className="h-8 w-8" />,
     title: 'Treinamento Educativo e Inclusivo',
   },
   {
-    icon: <BrainCircuit className="h-8 w-8 text-primary" />,
+    icon: <BrainCircuit className="h-8 w-8" />,
     title: 'Desenvolvimento físico + emocional para crianças',
   },
   {
-    icon: <Trophy className="h-8 w-8 text-primary" />,
+    icon: <Trophy className="h-8 w-8" />,
     title: 'Preparação Competitiva',
   },
   {
-    icon: <ShieldCheck className="h-8 w-8 text-primary" />,
+    icon: <ShieldCheck className="h-8 w-8" />,
     title: 'Ambiente seguro e acolhedor',
   },
   {
-    icon: <TrendingUp className="h-8 w-8 text-primary" />,
+    icon: <TrendingUp className="h-8 w-8" />,
     title: 'Resultados reais — evolução contínua',
   },
 ];
@@ -33,7 +33,7 @@ export default function DifferentiatorsSection() {
     <section className="bg-muted/20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-headline text-primary">Nossos Diferenciais</h2>
+          <h2 className="text-3xl font-bold font-headline">Nossos Diferenciais</h2>
           <p className="text-lg text-muted-foreground mt-2">O que nos torna únicos</p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

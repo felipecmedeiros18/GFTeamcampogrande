@@ -20,14 +20,14 @@ export default function HeroSection() {
       )}
       <div className="absolute inset-0 bg-black/70" />
       <div className="relative z-10 container mx-auto px-4">
-        <h1 className="text-4xl md:text-6xl font-headline font-bold text-primary tracking-tight">
+        <h1 className="text-4xl md:text-6xl font-headline font-bold tracking-tight">
           GF Team Campo Grande RJ
         </h1>
         <p className="mt-4 max-w-3xl mx-auto text-lg md:text-xl text-foreground/90">
           Jiu-jitsu Educativo, Inclusivo e de Alto Rendimento
         </p>
         <p className="mt-4 flex items-center justify-center gap-2 font-semibold text-foreground/80">
-          <MapPin className="h-5 w-5 text-primary" />
+          <MapPin className="h-5 w-5" />
           Estrada do Cabuçu, 2047 – Campo Grande – RJ
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">

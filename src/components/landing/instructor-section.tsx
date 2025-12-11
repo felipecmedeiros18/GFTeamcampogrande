@@ -10,7 +10,7 @@ export default function InstructorSection() {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           <div className="order-2 md:order-1 space-y-6">
-            <h2 className="text-3xl font-bold font-headline text-primary">O Professor</h2>
+            <h2 className="text-3xl font-bold font-headline">O Professor</h2>
             <p className="text-lg text-muted-foreground">
               Professor faixa-preta formado pela GFTeam, com anos de experiência no ensino de jiu-jitsu para todas as idades.
             </p>

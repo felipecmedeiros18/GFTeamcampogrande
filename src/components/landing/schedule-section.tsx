@@ -25,7 +25,7 @@ export default function ScheduleSection() {
     <section className="bg-muted/20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold font-headline text-primary">Horários das Turmas</h2>
+          <h2 className="text-3xl font-bold font-headline">Horários das Turmas</h2>
           <p className="text-lg text-muted-foreground mt-2">Encontre o melhor horário para você</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -43,7 +43,7 @@ export default function ScheduleSection() {
                 </div>
               )}
               <CardHeader>
-                <CardTitle className="text-2xl text-primary">{item.title}</CardTitle>
+                <CardTitle className="text-2xl">{item.title}</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">

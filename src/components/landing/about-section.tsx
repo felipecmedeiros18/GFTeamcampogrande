@@ -22,7 +22,7 @@ export default function AboutSection() {
             )}
           </div>
           <div className="space-y-6">
-            <h2 className="text-3xl font-bold font-headline text-primary">Sobre Nós</h2>
+            <h2 className="text-3xl font-bold font-headline">Sobre Nós</h2>
             <p className="text-lg text-muted-foreground">
               A GFTeam Campo Grande RJ é uma escola de jiu-jitsu formada por uma equipe profissional dedicada ao desenvolvimento humano através do esporte.
             </p>
