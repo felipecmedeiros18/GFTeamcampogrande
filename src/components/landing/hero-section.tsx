@@ -28,7 +28,7 @@ export default function HeroSection() {
         </p>
         <p className="mt-4 flex items-center justify-center gap-2 font-semibold text-white/80">
           <MapPin className="h-5 w-5" />
-          Estrada do Cabuçu, 2047 – Campo Grande – RJ
+          Est. do Cabuçu, 2047 - Sobrado - Campo Grande, Rio de Janeiro - RJ, 23052-230
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
           <Button size="lg" asChild>
