@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { Instagram, MapPin, MessageCircle } from 'lucide-react';
+import Link from 'next/link';
 
 export default function CtaSection() {
   const ctaImage = placeholderImages.placeholderImages.find(p => p.id === 'cta-background');
@@ -30,9 +31,13 @@ export default function CtaSection() {
             <MessageCircle className="mr-2 h-5 w-5" />
             WhatsApp
           </Button>
-          <Button size="lg" className="bg-pink-600 hover:bg-pink-700 text-white">
-            <Instagram className="mr-2 h-5 w-5" />
-            Instagram
+          <Button size="lg" className="bg-pink-600 hover:bg-pink-700 text-white" asChild>
+            <Link href="https://www.instagram.com/gfteamcg.rj?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+              <span>
+                <Instagram className="mr-2 h-5 w-5" />
+                Instagram
+              </span>
+            </Link>
           </Button>
           <Button size="lg" variant="secondary">
             <MapPin className="mr-2 h-5 w-5" />

@@ -21,7 +21,7 @@ export default function Footer() {
             </Link>
           </Button>
           <Button variant="ghost" size="icon" asChild>
-            <Link href="#" target="_blank">
+            <Link href="https://www.instagram.com/gfteamcg.rj?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
               <Instagram className="h-5 w-5 text-muted-foreground" />
               <span className="sr-only">Instagram</span>
             </Link>
