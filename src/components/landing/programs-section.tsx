@@ -30,7 +30,7 @@ const programs = [
 
 export default function ProgramsSection() {
   return (
-    <section>
+    <section id="programs">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold font-headline">Nossas Turmas</h2>

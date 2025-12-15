@@ -14,7 +14,7 @@ export default function HeroSection() {
           alt={heroImage.description}
           fill
           className="object-cover"
-          style={{ objectPosition: 'center 50%' }}
+          style={{ objectPosition: 'center 75%' }}
           data-ai-hint={heroImage.imageHint}
           priority
         />
@@ -36,7 +36,7 @@ export default function HeroSection() {
             <a href="#cta">Quero Fazer Uma Aula Experimental</a>
           </Button>
           <Button size="lg" variant="secondary" asChild>
-            <a href="https://wa.me/5521977316648" target="_blank">Falar no WhatsApp</a>
+            <a href="#programs">Sobre as Turmas</a>
           </Button>
         </div>
       </div>
